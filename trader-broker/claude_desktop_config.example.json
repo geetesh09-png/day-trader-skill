@@ -1,14 +1,18 @@
 {
   "mcpServers": {
-    "alpaca": {
-      "command": "uvx",
-      "args": ["alpaca-mcp-server"],
+    "kite": {
+      "command": "/full/path/to/your/kite-mcp-server",
       "env": {
-        "ALPACA_API_KEY": "YOUR_PAPER_API_KEY_TYPED_HERE_NEVER_IN_CHAT",
-        "ALPACA_SECRET_KEY": "YOUR_PAPER_SECRET_KEY_TYPED_HERE_NEVER_IN_CHAT",
-        "ALPACA_PAPER_TRADE": "true",
-        "ALPACA_TOOLSETS": "account,trading,stock-data"
+        "APP_MODE": "stdio",
+        "KITE_API_KEY": "YOUR_KITE_CONNECT_API_KEY_TYPED_HERE_NEVER_IN_CHAT",
+        "KITE_API_SECRET": "YOUR_KITE_CONNECT_API_SECRET_TYPED_HERE_NEVER_IN_CHAT"
       }
     }
-  }
+  },
+  "_notes": [
+    "Zerodha's own Kite MCP server: https://github.com/zerodha/kite-mcp-server (build it, then point command at it).",
+    "The hosted https://mcp.kite.trade/mcp needs no keys but leaves out placing orders; good for quotes, holdings and positions.",
+    "Placing orders through an API needs a static IP registered with Zerodha (SEBI's rules for API orders).",
+    "In Claude, set the Kite order tools (place_order, modify_order, cancel_order) to Needs approval, never Always allow."
+  ]
 }

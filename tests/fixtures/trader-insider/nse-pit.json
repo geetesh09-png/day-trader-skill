@@ -1,0 +1,72 @@
+{
+ "data": [
+  {
+   "symbol": "DEMOIND",
+   "company": "Demo Industries Limited",
+   "acqName": "Demo Family Trust",
+   "personCategory": "Promoter Group",
+   "secType": "Equity Shares",
+   "secAcq": "250000",
+   "secVal": "265000000",
+   "tdpTransactionType": "Buy",
+   "acqMode": "Market Purchase",
+   "acqfromDt": "21-Feb-2023",
+   "acqtoDt": "22-Feb-2023",
+   "intimDt": "23-Feb-2023",
+   "date": "23-Feb-2023 19:10",
+   "befAcqSharesPer": "51.20",
+   "afterAcqSharesPer": "51.45",
+   "did": "7001"
+  },
+  {
+   "symbol": "DEMOIND",
+   "company": "Demo Industries Limited",
+   "acqName": "A. Director",
+   "personCategory": "Director",
+   "secType": "Equity Shares",
+   "secAcq": "5000",
+   "secVal": "5250000",
+   "tdpTransactionType": "Sell",
+   "acqMode": "Market Sale",
+   "acqfromDt": "10-Feb-2023",
+   "acqtoDt": "10-Feb-2023",
+   "intimDt": "20-Feb-2023",
+   "date": "20-Feb-2023 18:00",
+   "befAcqSharesPer": "0.10",
+   "afterAcqSharesPer": "0.05",
+   "did": "7002"
+  },
+  {
+   "symbol": "SAMPLECO",
+   "company": "Sample Company Limited",
+   "acqName": "Sample Promoter",
+   "personCategory": "Promoters",
+   "secType": "Equity Shares",
+   "secAcq": "1000000",
+   "secVal": "0",
+   "tdpTransactionType": "Buy",
+   "acqMode": "Inter-se-Transfer",
+   "acqfromDt": "15-Feb-2023",
+   "acqtoDt": "15-Feb-2023",
+   "intimDt": "16-Feb-2023",
+   "date": "16-Feb-2023 20:00",
+   "did": "7003"
+  },
+  {
+   "symbol": "SAMPLECO",
+   "company": "Sample Company Limited",
+   "acqName": "Sample Promoter",
+   "personCategory": "Promoters",
+   "secType": "Equity Shares",
+   "secAcq": "300000",
+   "secVal": "30000000",
+   "tdpTransactionType": "Pledge Revoke",
+   "acqMode": "Revokation of Pledge",
+   "acqfromDt": "01-Jan-2023",
+   "acqtoDt": "01-Jan-2023",
+   "intimDt": "03-Jan-2023",
+   "date": "03-Jan-2023 20:00",
+   "did": "7004"
+  }
+ ]
+}
