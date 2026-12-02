@@ -1,0 +1,34 @@
+{
+ "data": [
+  {
+   "symbol": "DEMOIND",
+   "desc": "Financial Result Updates",
+   "an_dt": "24-Feb-2023 08:20:15",
+   "sort_date": "2023-02-24 08:20:15",
+   "attchmntText": "Demo Industries Limited has informed the Exchange about the Audited Financial Results for the period ended December 31, 2022",
+   "attchmntFile": "https://nsearchives.nseindia.com/corporate/DEMOIND_24022023082015_Results.pdf",
+   "sm_name": "Demo Industries Limited",
+   "seq_id": "900001"
+  },
+  {
+   "symbol": "DEMOIND",
+   "desc": "Trading Window-XBRL",
+   "an_dt": "20-Feb-2023 17:05:00",
+   "sort_date": "2023-02-20 17:05:00",
+   "attchmntText": "Closure of trading window",
+   "attchmntFile": "https://nsearchives.nseindia.com/corporate/DEMOIND_20022023_TW.pdf",
+   "sm_name": "Demo Industries Limited",
+   "seq_id": "900002"
+  },
+  {
+   "symbol": "DEMOIND",
+   "desc": "Resignation of Director",
+   "an_dt": "10-Jan-2023 19:00:00",
+   "sort_date": "2023-01-10 19:00:00",
+   "attchmntText": "Resignation of an Independent Director",
+   "attchmntFile": "",
+   "sm_name": "Demo Industries Limited",
+   "seq_id": "900003"
+  }
+ ]
+}

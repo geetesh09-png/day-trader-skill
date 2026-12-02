@@ -1,0 +1,134 @@
+{
+ "resCmpData": [
+  {
+   "re_from_dt": "01-Jan-2022",
+   "re_to_dt": "31-Mar-2022",
+   "re_net_sale": "210000.0",
+   "re_net_profit": "18000.0",
+   "re_dil_eps": "26.6",
+   "re_consolidated": "Y",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-10"
+  },
+  {
+   "re_from_dt": "01-Jan-2022",
+   "re_to_dt": "31-Mar-2022",
+   "re_net_sale": "168000.0",
+   "re_net_profit": "14400.0",
+   "re_dil_eps": "21.28",
+   "re_consolidated": "N",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-10"
+  },
+  {
+   "re_from_dt": "01-Apr-2022",
+   "re_to_dt": "30-Jun-2022",
+   "re_net_sale": "205000.0",
+   "re_net_profit": "17000.0",
+   "re_dil_eps": "25.1",
+   "re_consolidated": "Y",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-11"
+  },
+  {
+   "re_from_dt": "01-Apr-2022",
+   "re_to_dt": "30-Jun-2022",
+   "re_net_sale": "164000.0",
+   "re_net_profit": "13600.0",
+   "re_dil_eps": "20.08",
+   "re_consolidated": "N",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-11"
+  },
+  {
+   "re_from_dt": "01-Jul-2022",
+   "re_to_dt": "30-Sep-2022",
+   "re_net_sale": "220000.0",
+   "re_net_profit": "16500.0",
+   "re_dil_eps": "24.4",
+   "re_consolidated": "Y",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-12"
+  },
+  {
+   "re_from_dt": "01-Jul-2022",
+   "re_to_dt": "30-Sep-2022",
+   "re_net_sale": "176000.0",
+   "re_net_profit": "13200.0",
+   "re_dil_eps": "19.52",
+   "re_consolidated": "N",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-12"
+  },
+  {
+   "re_from_dt": "01-Oct-2022",
+   "re_to_dt": "31-Dec-2022",
+   "re_net_sale": "240000.0",
+   "re_net_profit": "21240.0",
+   "re_dil_eps": "31.4",
+   "re_consolidated": "Y",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-13"
+  },
+  {
+   "re_from_dt": "01-Oct-2022",
+   "re_to_dt": "31-Dec-2022",
+   "re_net_sale": "192000.0",
+   "re_net_profit": "16992.0",
+   "re_dil_eps": "25.12",
+   "re_consolidated": "N",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-13"
+  },
+  {
+   "re_from_dt": "01-Oct-2021",
+   "re_to_dt": "31-Dec-2021",
+   "re_net_sale": "200000.0",
+   "re_net_profit": "18000.0",
+   "re_dil_eps": "26.6",
+   "re_consolidated": "Y",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-14"
+  },
+  {
+   "re_from_dt": "01-Oct-2021",
+   "re_to_dt": "31-Dec-2021",
+   "re_net_sale": "160000.0",
+   "re_net_profit": "14400.0",
+   "re_dil_eps": "21.28",
+   "re_consolidated": "N",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-14"
+  },
+  {
+   "re_from_dt": "01-Jul-2021",
+   "re_to_dt": "30-Sep-2021",
+   "re_net_sale": "190000.0",
+   "re_net_profit": "15000.0",
+   "re_dil_eps": "22.2",
+   "re_consolidated": "Y",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-15"
+  },
+  {
+   "re_from_dt": "01-Jul-2021",
+   "re_to_dt": "30-Sep-2021",
+   "re_net_sale": "152000.0",
+   "re_net_profit": "12000.0",
+   "re_dil_eps": "17.76",
+   "re_consolidated": "N",
+   "re_audited": "U",
+   "re_create_dt": "2023-02-15"
+  },
+  {
+   "re_from_dt": "01-Apr-2021",
+   "re_to_dt": "31-Mar-2022",
+   "re_net_sale": "800000.0",
+   "re_net_profit": "68000.0",
+   "re_dil_eps": "100.5",
+   "re_consolidated": "Y",
+   "re_audited": "A",
+   "re_create_dt": "2022-05-01"
+  }
+ ]
+}
